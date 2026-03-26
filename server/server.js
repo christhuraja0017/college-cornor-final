@@ -1,0 +1,36 @@
+import express from 'express';
+import cors from 'cors';
+import 'dotenv/config.js';
+import connectDB from './configs/db.js';
+import {inngest,functions} from './inngest/index.js';
+import {serve} from 'inngest/express';
+import { clerkMiddleware } from '@clerk/express'
+import userRouter from './routes/userRoutes.js';
+import { getUserData } from './controllers/userController.js';
+import postRouter from './routes/postRoutes.js';
+import storyRouter from './routes/storyRoutes.js';
+import messageRouter from './routes/messageRoute.js';
+
+const app=express();
+const PORT=process.env.PORT||4000;
+
+app.use(express.json());
+app.use(cors({
+  origin: process.env.FRONTEND_URL || "http://localhost:5173",
+  credentials: true
+}));
+app.use(clerkMiddleware());
+
+await connectDB();
+
+
+app.get('/', (req,res)=>{res.send('server is running')});
+app.use('/api/inngest',serve({client:inngest,functions}));
+app.use('/api/user',userRouter);
+app.use('/api/post',postRouter);
+app.use('/api/story',storyRouter);
+app.use('/api/message',messageRouter);
+
+app.listen(PORT,()=>{
+    console.log(`server is running on ${PORT}`);
+})
