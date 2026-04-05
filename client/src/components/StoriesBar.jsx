@@ -1,11 +1,11 @@
 import React, { useEffect ,useState} from 'react'
-import { dummyStoriesData } from '../assets/assets'
+import { dummyStoriesData } from '../assets/assets.js'
 import { LogIn, Plus } from 'lucide-react'
 import moment from 'moment'
-import StroyModel from './StroyModel'
-import StoryViewer from './StoryViewer'
+import StroyModel from './StroyModel.jsx'
+import StoryViewer from './StoryViewer.jsx'
 import { useAuth } from '@clerk/clerk-react'
-import api from '../api/axios'
+import api from '../api/axios.js'
 import toast from 'react-hot-toast'
 
 const StoriesBar = () => {

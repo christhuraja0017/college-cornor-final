@@ -3,8 +3,8 @@ import { ImageIcon, SendHorizonal, CheckCheck, Check } from 'lucide-react';
 import { useDispatch, useSelector } from 'react-redux';
 import { useParams } from 'react-router-dom';
 import { useAuth, useUser } from '@clerk/clerk-react';
-import api from '../api/axios';
-import { addMessages, fetchMessages, resetMessages } from '../features/messages/messagesSlice';
+import api from '../api/axios.js';
+import { addMessages, fetchMessages, resetMessages } from '../features/messages/messagesSlice.js';
 import toast from 'react-hot-toast'
 
 const Chatbox = () => {

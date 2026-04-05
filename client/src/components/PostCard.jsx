@@ -4,7 +4,7 @@ import moment from 'moment';
 import { useNavigate } from 'react-router-dom';
 import { useSelector } from 'react-redux';
 import { useAuth, useUser } from '@clerk/clerk-react';
-import api from '../api/axios';
+import api from '../api/axios.js';
 import toast from 'react-hot-toast';
 
 const PostCard = ({ post }) => {

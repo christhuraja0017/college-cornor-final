@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react'
 import { Bell, MessageCircle, Heart, UserPlus, UserCheck, X } from 'lucide-react'
 import { useSelector, useDispatch } from 'react-redux'
-import { markAllRead, clearNotifications } from '../features/notifications/notificationsSlice'
+import { markAllRead, clearNotifications } from '../features/notifications/notificationsSlice.js'
 import { useNavigate } from 'react-router-dom'
 import moment from 'moment'
 

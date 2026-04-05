@@ -1,10 +1,10 @@
 import React, { useState } from 'react'
-import { dummyUserData } from '../assets/assets';
+import { dummyUserData } from '../assets/assets.js';
 import { Image, X } from 'lucide-react';
 import toast from 'react-hot-toast';
 import { useSelector } from 'react-redux';
 import { useAuth } from '@clerk/clerk-react';
-import api from '../api/axios';
+import api from '../api/axios.js';
 import { useNavigate } from 'react-router-dom';
 
 const createPost = () => {

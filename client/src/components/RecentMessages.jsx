@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react'
-import { dummyRecentMessagesData } from '../assets/assets';
+import { dummyRecentMessagesData } from '../assets/assets.js';
 import { Link } from 'react-router-dom';
 import moment from 'moment';
 import { useAuth, useUser } from '@clerk/clerk-react';
-import api from '../api/axios';
+import api from '../api/axios.js';
 import toast from 'react-hot-toast';
 
 const RecentMessages = () => {

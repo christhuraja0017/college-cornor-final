@@ -3,8 +3,8 @@ import {Users,UserPlus,UserCheck,UserRoundPen,MessageSquare, icons, LogIn} from 
 import { data, useNavigate } from 'react-router-dom';
 import { useSelector,useDispatch } from 'react-redux';
 import { useAuth } from '@clerk/clerk-react';
-import { fetchConnections } from '../features/connections/connectionSlice';
-import api from '../api/axios';
+import { fetchConnections } from '../features/connections/connectionSlice.js';
+import api from '../api/axios.js';
 import toast from 'react-hot-toast';
 // import {
 //   dummyConnectionData as connections,

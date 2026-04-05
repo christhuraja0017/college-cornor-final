@@ -1,13 +1,13 @@
 import React, { useEffect, useState } from 'react'
-import { dummyConnectionData } from '../assets/assets'
+import { dummyConnectionData } from '../assets/assets.js'
 import { Search } from 'lucide-react';
-import UserCard from '../components/UserCard';
-import Loading from '../components/loading';
+import UserCard from '../components/UserCard.jsx';
+import Loading from '../components/Loading.jsx';
 import { useAuth } from '@clerk/clerk-react';
 import toast from 'react-hot-toast';
 import { useDispatch } from 'react-redux';
-import { fetchUser } from '../features/user/userSlice';
-import api from '../api/axios';
+import { fetchUser } from '../features/user/userSlice.js';
+import api from '../api/axios.js';
 
 const discover = () => {
 

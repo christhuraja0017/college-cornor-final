@@ -1,11 +1,11 @@
 import React, { useEffect, useState } from 'react'
-import { assets, dummyPostData } from '../assets/assets';
-import Loading from '../components/loading';
-import StoriesBar from '../components/StoriesBar';
-import PostCard from '../components/PostCard';
-import RecentMessages from '../components/RecentMessages';
+import { assets, dummyPostData } from '../assets/assets.js';
+import Loading from '../components/Loading.jsx';
+import StoriesBar from '../components/StoriesBar.jsx';
+import PostCard from '../components/PostCard.jsx';
+import RecentMessages from '../components/RecentMessages.jsx';
 import { useAuth } from '@clerk/clerk-react';
-import api from '../api/axios';
+import api from '../api/axios.js';
 import toast from 'react-hot-toast';
 
 const feed = () => {

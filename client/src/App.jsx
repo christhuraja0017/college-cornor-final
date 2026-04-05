@@ -1,24 +1,24 @@
 import React, { useRef } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
-import Login from './pages/login';
-import Feed from './pages/feed';
-import Messages from './pages/messages';
-import Chatbox from './pages/chatbox';
-import Connections from './pages/connection';
-import Discover from './pages/discover';
-import Profile from './pages/profile';
-import CreatePost from './pages/createPost';
+import Login from './pages/login.jsx';
+import Feed from './pages/feed.jsx';
+import Messages from './pages/messages.jsx';
+import Chatbox from './pages/chatbox.jsx';
+import Connections from './pages/connection.jsx';
+import Discover from './pages/discover.jsx';
+import Profile from './pages/profile.jsx';
+import CreatePost from './pages/createPost.jsx';
 import { useUser, useAuth } from '@clerk/clerk-react'
-import Layout from './pages/layout';
+import Layout from './pages/layout.jsx';
 import toast, { Toaster } from 'react-hot-toast';
 import { useEffect } from 'react';
 import { useDispatch } from 'react-redux';
-import { fetchUser } from './features/user/userSlice';
-import { fetchConnections } from './features/connections/connectionSlice';
-import { addMessages } from './features/messages/messagesSlice';
-import { setOnlineUsers, userCameOnline, userWentOffline } from './features/presence/presenceSlice';
-import { addNotification } from './features/notifications/notificationsSlice';
-import Notification from './components/Notification';
+import { fetchUser } from './features/user/userSlice.js';
+import { fetchConnections } from './features/connections/connectionSlice.js';
+import { addMessages } from './features/messages/messagesSlice.js';
+import { setOnlineUsers, userCameOnline, userWentOffline } from './features/presence/presenceSlice.js';
+import { addNotification } from './features/notifications/notificationsSlice.js';
+import Notification from './components/Notification.jsx';
 
 const App = () => {
   const { user } = useUser()
